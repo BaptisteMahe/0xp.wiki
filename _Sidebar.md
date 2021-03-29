@@ -54,7 +54,7 @@
   * [environment & environment.prod](./Environment-FrontEnd)
 
 * [Outils de travail](./Tools)
-  * [Git])(./Git)
+  * [Git](./Git)
   * [Github](./Github)
   * [CI - CD & Unit Testing](./CI-CD-&-Unit-Testing)
   * [Jira](./Jira)
