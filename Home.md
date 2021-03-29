@@ -46,7 +46,10 @@ Nous avions personnellement mit un place **un cycle de sprints de 2 semaines** a
 
 ## 3. Quelques idées de premières tâches
 
-Vous pouvez tout d'abord jeter un oeil au backlog de notre ancien tableau Jira [ici](https://0xp.atlassian.net/secure/RapidBoard.jspa?rapidView=1&projectKey=ZXP&view=planning.nodetail&issueLimit=100) (Contactez-moi pour que je vous donne l'accés *cf footer*).
+Vous pouvez tout d'abord jeter un oeil au backlog de notre ancien tableau Jira [ici](https://0xp.atlassian.net/secure/RapidBoard.jspa?rapidView=1&projectKey=ZXP&view=planning.nodetail&issueLimit=100) (Contactez-moi pour que je vous donne l'accés *cf footer*).\
+Dans le *bundel* que vous a remis Monsieur Magnani se trouvent un certain nombre d'idées quant aux premières pistes d'améliorations de l'application.\
+
+ 
 
 # 4. Les bases
 
