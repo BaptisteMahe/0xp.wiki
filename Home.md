@@ -19,7 +19,7 @@ Globalement on peut séparer le projet en 3 parties :
 
 ![struct](https://github.com/BaptisteMahe/0xp/blob/dev/.github/docs/struct.PNG)
 
-Le **FrontEnd** représente est le code de l'interface client, le site web en somme, il est écrit en Angular. Il permet aux différents utilisateurs de communiquer au **Backend**, un serveur Node.js pour modifier son profil, ajouter ou chercher des offres ou des entreprises (et bien d'autres fonctionnalités). Toutes ces données sont stockées dans la base donnée MongoDB qui communique avec l'API MongoDB.js de Node.
+Le **FrontEnd** est le code de l'interface client, le site web en somme, il est écrit en Angular. Il permet aux différents utilisateurs de communiquer au **Backend**, un serveur Node.js pour modifier son profil, ajouter ou chercher des offres ou des entreprises (et bien d'autres fonctionnalités). Toutes ces données sont stockées dans la base donnée MongoDB qui communique avec l'API MongoDB.js de Node.
 
 Vous trouverez ces 3 parties détaillées aux pages suivante :
 ### 1. [Le FrontEnd](./FrontEnd)
@@ -27,6 +27,8 @@ Vous trouverez ces 3 parties détaillées aux pages suivante :
 ### 3. [MongoDB](./MongoDB)
 
 # 3. Pour bien commencer
+
+La strcture décrite plus haut est **trés classique** dans le milieu des applications web. Je vous recommende fortement de vous familiariser (si ce n'est pas déjà le cas) avec les concepts "Single Page Web Application", "REST API", "Hypertext Transfer Protocol" (HTTP), "Base de donnée orientée document" (MongoDB).
 
 ## 1. Bien utiliser ce wiki
 
