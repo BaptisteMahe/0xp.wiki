@@ -79,4 +79,4 @@ Les différentes strucures de données sont décritent aux pages suivantes :
 * [document.model](./document.model)
 * [avis.model](./avis.model)
 
-Pour executer l'application en local, se référer au fichier **README.md** du repo.
+Pour executer l'application en local, se référer au fichier [README.md](https://github.com/BaptisteMahe/0xp/blob/dev/README.md) du repo.
