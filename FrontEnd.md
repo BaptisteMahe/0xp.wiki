@@ -8,3 +8,6 @@ On y retrouve 3 langages différents :
 3. **Javascript** : Ce langage de programmation est utile pour toute la logique contenu dans les différents composants de l'application comme la communication avec le serveur (BackEnd), la gestion des données entre les composants etc...
 
 Avec ces langages nous utilisons **Angular**, un Framework de développement d'application web qui est écrit en Typescript (une surcouche de Javascript). Ce Framework est *component based* et adopte donc la philosophie de créer une applications à l'aide de plusieurs composants de bases (une NavBar, un Footer etc...) que l'on réutilise au mieux dans toute l'application.
+
+## Overview de la section
+
