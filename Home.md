@@ -10,7 +10,7 @@ J'ai constitué toute cette documentation pour vous permettre de prendre en main
 
 Cela dit je donne quelques exemples de petites tâches à effectuer au début pour prendre en main le système [ici](https://github.com/BaptisteMahe/0xp/wiki#3-quelques-id%C3%A9es-de-premi%C3%A8res-t%C3%A2ches). Alors si vous maîtrisez un minimum git vous ne devrez pas avoir trop peur de commencer les modifications rapidement. Gardez bien en tête que beaucoup de réponse à vos questions se trouvent ici.
 
-Ne connaissant pas votre niveau je vous invite à aller chercher sur google tout les mots techniques que vous ne comprenez pas./
+Ne connaissant pas votre niveau je vous invite à aller chercher sur google tout les mots techniques que vous ne comprenez pas.\
 Bon projet et bonne 3A !
 
 # 2. L'architecture globale
