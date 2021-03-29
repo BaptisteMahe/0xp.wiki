@@ -15,7 +15,14 @@ Bon projet et bonne 3A !
 # 2. L'architecture globale
 
 Globalement on peut séparer le projet en 3 parties :
+
 ![struct](https://github.com/BaptisteMahe/0xp/blob/dev/.github/docs/struct.PNG)
+
+## 1. Le FrontEnd
+
+## 2. Le BackEnd
+
+## 3. MongoDB
 
 # 3. Pour bien commencer
 
