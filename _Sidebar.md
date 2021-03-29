@@ -1,4 +1,5 @@
 * [Home](./Home)
+
 * [BackEnd](./Backend)
   * Général
     * Node
@@ -7,22 +8,53 @@
     * Express
     * server.js
     * setup.js
-  * controllers
+  * Models
+    * user.model
+    * company.model
+    * offer.model
+    * select.model
+    * document.model
+    * avis.model
+  * Controllers
     * User
     * Company
     * Offer
     * Select
     * Document
     * Avis
-  * models
-    * user.model
-    * company.model
-    * offer.model
-    * select.model
-    * document.model
-> > > avis.model\
-***
 
+* [FrontEnd](./FrontEnd)
+  * Général
+    * HTML, SCSS et Typescript
+    * Angular
+    * Material
+  * Models
+    * User
+    * Company
+    * Offer
+    * SelectOption
+    * Document
+    * Avis
+    * Filter
+    * RegisterForm
+  * Components
+    * ...
+  * Services 
+    * user.service
+    * company.service
+    * offer.service
+    * select.service
+    * document.service
+    * avis.service
+  * Modules 
+    * app.module
+    * app-routing.module
+    * material.module
+  * Assets
+  * environment & environment.prod
 
-***
-[FrontEnd](./FrontEnd)
+* Outils de travail
+  * Git
+  * Github
+  * CI - CD & Unit Testing
+  * Jira
