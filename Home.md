@@ -6,7 +6,8 @@ Ce wiki est destiné aux étudiant de l'ECM reprenant le projet 0xp pour le Site
 
 Bonjour les 3As, j'espère que vous découvrez ce wiki dés le debut du projet...\
 J'ai constitué toute cette documentation pour vous permettre de prendre en main le plus efficacement possible. Même si elle est un peu longue je vous conseil de lire toutes les parties avant de commencer les modifications.\
-Cela dit je donne quelques exemples de petites tâches à effectuer au début pour prendre en main le système [ici](https://github.com/BaptisteMahe/0xp/wiki#3-pour-bien-commencer). 
+Cela dit je donne quelques exemples de petites tâches à effectuer au début pour prendre en main le système [ici](https://github.com/BaptisteMahe/0xp/wiki#3-quelques-id%C3%A9es-de-premi%C3%A8res-t%C3%A2ches). Alors si vous maîtrisez un minimum git vous ne devrez pas avoir trop peur de commencer les modifications rapidement. Gardez bien en tête que beaucoup de réponse à vos questions se trouvent ici.
+Bon projet et bonne 3A !
 
 # 2. L'architecture globale
 
