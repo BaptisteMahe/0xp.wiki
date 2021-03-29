@@ -21,11 +21,10 @@ Globalement on peut séparer le projet en 3 parties :
 
 Le **FrontEnd** représente est le code de l'interface client, le site web en somme, il est écrit en Angular. Il permet aux différents utilisateurs de communiquer au **Backend**, un serveur Node.js pour modifier son profil, ajouter ou chercher des offres ou des entreprises (et bien d'autres fonctionnalités). Toutes ces données sont stockées dans la base donnée MongoDB qui communique avec l'API MongoDB.js de Node.
 
-## 1. [Le FrontEnd](./Le-FrontEnd)
-
-## 2. [Le BackEnd](./Le-BackEnd)
-
-## 3. [MongoDB](./MongoDB)
+Vous trouverez ces 3 parties détaillées aux pages suivante :
+### 1. [Le FrontEnd](./Le-FrontEnd)
+### 2. [Le BackEnd](./Le-BackEnd)
+### 3. [MongoDB](./MongoDB)
 
 # 3. Pour bien commencer
 
