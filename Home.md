@@ -6,7 +6,7 @@ Ce wiki est destiné aux étudiant de l'ECM reprenant le projet 0xp pour le Site
 
 Bonjour les 3As, j'espère que vous découvrez ce wiki dés le debut du projet...
 
-J'ai constitué toute cette documentation pour vous permettre de prendre en main le plus efficacement possible. Même si elle est un peu longue je vous conseil de lire toutes les parties avant de commencer les modifications.
+J'ai constitué toute cette documentation pour vous permettre de prendre en main le système le plus efficacement possible. Même si elle est un peu longue je vous conseil de lire toutes les parties avant de commencer les modifications.
 
 Cela dit je donne quelques exemples de petites tâches à effectuer au début pour prendre en main le système [ici](https://github.com/BaptisteMahe/0xp/wiki#3-quelques-id%C3%A9es-de-premi%C3%A8res-t%C3%A2ches). Alors si vous maîtrisez un minimum git vous ne devrez pas avoir trop peur de commencer les modifications rapidement. Gardez bien en tête que beaucoup de réponse à vos questions se trouvent ici.
 
@@ -29,6 +29,14 @@ Vous trouverez ces 3 parties détaillées aux pages suivante :
 # 3. Pour bien commencer
 
 ## 1. Bien utiliser ce wiki
+
+**1er conseil : Toujours l'avoir avec soi.**/
+Pour bien saisir l'intéret et le fonctionnement des différents composants de l'application je vous conseil d'avoir toujours la page du wiki qui le concerne ouverte à côté au cas où. Au début cela permet de comprendre plus vite et une fois l'application prise en main cela insite à maintenir à jour la documentation au fil des modifications fonctionnelles.
+
+**2ème conseil : Avoir en tête l'architecture**
+
+
+
 ## 2. Gestion de projet
 ## 3. Quelques idées de premières tâches
 
