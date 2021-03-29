@@ -71,10 +71,11 @@ Les différentes couleurs représentent les accès possibles en fonction du type
 Les pages de contenues en rouge sont des pages pas encore fonctionnelles.
 
 Les différentes strucures de données sont décritent aux pages suivantes :
-*
-*
-*
-*
-
+* [user.model](./user.model)
+* [company.model](./company.model)
+* [offer.model](./offer.model)
+* [sector.model](./sector.model)
+* [document.model](./document.model)
+* [avis.model](./avis.model)
 
 Pour executer l'application en local, se référer au fichier **README.md** du repo.
