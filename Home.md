@@ -65,6 +65,6 @@ Nous avons défini 3 types d'utlisateurs dans l'application :
 * company : Il peut consulter les offres, modifier les informations de son profil (différentes du profil étudiant) et ajouter et modifier ses offres.
 
 L'arborescence des pages de contenus du site :
-![arbo](https://github.com/BaptisteMahe/0xp/blob/dev/.github/docs/arbo.PNG)
+![arbo](https://github.com/BaptisteMahe/0xp/blob/dev/.github/docs/arbo.jpg)
 
 Pour executer l'application en local, se référer au fichier **README.md** du repo.
