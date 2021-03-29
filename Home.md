@@ -59,10 +59,10 @@ Quelques idées supplémentaires :
 
 # 4. Les bases
 
-Nous avons défini 3 types d'utlisateurs dans l'application :
-* admin : Il peut gérer les offres postées, en ajouter, ajouter ou modifier les entreprises présentent.
-* student : Il peut consulter les offres, modifier les informations de son profil, ajouter des avis sur les entreprises.
-* company : Il peut consulter les offres, modifier les informations de son profil (différentes du profil étudiant) et ajouter et modifier ses offres.
+Nous avons défini **3 types d'utlisateurs** dans l'application :
+* **admin** : Il peut gérer les offres postées, en ajouter, ajouter ou modifier les entreprises présentent.
+* **student** : Il peut consulter les offres, modifier les informations de son profil, ajouter des avis sur les entreprises.
+* **company** : Il peut consulter les offres, modifier les informations de son profil (différentes du profil étudiant) et ajouter et modifier ses offres.
 
 L'arborescence des pages de contenus du site (FrontEnd) :
 ![arbo](https://github.com/BaptisteMahe/0xp/blob/dev/.github/docs/arbo.jpg)
