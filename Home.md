@@ -40,8 +40,8 @@ Il est juste sur la droite de l'écran, il permet de naviguer efficacement à tr
 
 ## 2. Gestion de projet
 
-Prendre rapidement contact avec le Service Entreprise de l'ECM est trés important. Elles sont trés intéressées par le projet et vous aiderons à bien définir les limites et les objectifs.\
-Nous avions personnellement mit un place un cycle de sprints de 2 semaines avec une réunion à chaque fin de sprint avec elle. Nous avons pu bien avancé grâce à cela. Je recommande cette méthode.
+Prendre rapidement contact avec le **Service Entreprise** de l'ECM est trés important. Elles sont trés intéressées par le projet et vous aiderons a bien définir les limites et les objectifs.\
+Nous avions personnellement mit un place **un cycle de sprints de 2 semaines** avec une réunion à chaque fin de sprint avec elles. Nous avons pu bien avancé grâce à cela. Je recommande cette méthode. En complément de ça nous avons créer un tableau [Jira](https://www.atlassian.com/fr/software/jira) agile pour la séparation des tâches et le travail en équipe.
 
 
 ## 3. Quelques idées de premières tâches
