@@ -17,7 +17,7 @@ On a aussi l'explication des deux dépendences majeures du BackEnd à savoir **M
 Les deux fichiers javascript présents dans l'application **server.js** et **setup.js** y sont aussi expliqués.
 
 ### [Models](./Models-BackEnd)
-Cette partie contient la description des différents modèles de données définis dans le dossier [back-node/controllers](https://github.com/BaptisteMahe/0xp/tree/dev/back-node/controllers) du projet.\
+Cette partie contient la description des différents modèles de données définis dans le dossier [back-node/models](https://github.com/BaptisteMahe/0xp/tree/dev/back-node/models) du projet.\
 Ces modèles sont importés dans le [setup.js](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/setup.js) pour être transmient aux réglages de la base de données grâce à l'API MongoDB.js.\
 Vous verrez qu'ils sont cohérents avec [les modèles définis dans le Frontend](./Models-FrontEnd)
 
