@@ -1,1 +1,1 @@
-Welcome to the 0xp wiki!
+Bienvenu sur le Wiki 0xp !
