@@ -35,8 +35,11 @@ La strcture décrite plus haut est **trés classique** dans le milieu des applic
 **1er conseil : Toujours l'avoir avec soi.**\
 Pour bien saisir l'intéret et le fonctionnement des différents composants de l'application je vous conseil d'avoir toujours la page du wiki qui le concerne ouverte à côté au cas où. Au début cela permet de comprendre plus vite et une fois l'application prise en main cela insite à maintenir à jour la documentation pendant des modifications fonctionnelles.
 
-**2ème conseil : Avoir en tête le répertoire**\
+**2ème conseil : Avoir en tête le répertoire.**\
 Il est juste sur la droite de l'écran, il permet de naviguer efficacement à travers toute la documentation.
+
+**3ème conseil : Le maintenir à jour**\
+Pour les prochains ou les personnes qui vont maintenir l'application, il est toujours intéressant d'avoir une doc à jour. Mettez ce wiki à jour avec vos modifications pour conserver son utilité !
 
 ## 2. Gestion de projet
 
@@ -47,10 +50,11 @@ Nous avions personnellement mit un place **un cycle de sprints de 2 semaines** a
 ## 3. Quelques idées de premières tâches
 
 Vous pouvez tout d'abord jeter un oeil au backlog de notre ancien tableau Jira [ici](https://0xp.atlassian.net/secure/RapidBoard.jspa?rapidView=1&projectKey=ZXP&view=planning.nodetail&issueLimit=100) (Contactez-moi pour que je vous donne l'accés *cf footer*).\
-Dans le *bundel* que vous a remis Monsieur Magnani se trouvent un certain nombre d'idées quant aux premières pistes d'améliorations de l'application.
-
- 
+Dans le *bundle* que vous a remis Monsieur Magnani se trouvent un certain nombre d'idées quant aux premières pistes d'améliorations de l'application.\
+Quelques idées supplémentaires :
+* Commencer par faire tester l'application existante par des entreprises, des élèves et le service entreprise pour partir de leurs remarques.
+* Remettre sur pied le module de Matching.
+* Mettre en place [un thème Matérial](https://material.angular.io/guide/theming) pour l'application.
+* *Essayer* de contacter le CRI pour mise en place du CAS & accès à la base de données réelle des stages.
 
 # 4. Les bases
-
-# 5. Liens utiles
