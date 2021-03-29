@@ -14,6 +14,9 @@ Bon projet et bonne 3A !
 
 # 2. L'architecture globale
 
+Globalement on peut séparer le projet en 3 parties :
+![struct](https://github.com/BaptisteMahe/0xp/.github/docs/struct.png)
+
 # 3. Pour bien commencer
 
 ## 1. Bien utiliser ce wiki
