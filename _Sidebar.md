@@ -51,7 +51,7 @@
     * app-routing.module
     * material.module
   * [Assets](./Assets)
-  * [environment & environment.prod](./Environment-FrontEnd)
+  * [Environment](./Environment-FrontEnd)
 
 * [Outils de travail](./Tools)
   * [Git](./Git)
