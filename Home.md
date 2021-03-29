@@ -12,9 +12,9 @@ Cela dit je donne quelques exemples de petites tâches à effectuer au début po
 
 # 3. Pour bien commencer
 
-1. Bien utiliser ce wiki
-2. Gestion de projet
-3. Quelques idées de premières tâches
+## 1. Bien utiliser ce wiki
+## 2. Gestion de projet
+## 3. Quelques idées de premières tâches
 
 # 4. Les bases
 
