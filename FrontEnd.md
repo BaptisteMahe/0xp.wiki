@@ -9,5 +9,20 @@ On y retrouve 3 langages différents :
 
 Avec ces langages nous utilisons **Angular**, un Framework de développement d'application web qui est écrit en Typescript (une surcouche de Javascript). Ce Framework est *component based* et adopte donc la philosophie de créer une applications à l'aide de plusieurs composants de bases (une NavBar, un Footer etc...) que l'on réutilise au mieux dans toute l'application.
 
-## Overview de la section
+## Résumé de la section
 
+Ces informations concernent les fichiers contenus dans le dossier [front-angular](https://github.com/BaptisteMahe/0xp/tree/dev/front-angular) du projet.
+
+### [Général](./Général-FrontEnd)
+
+### [Models](./Models-FrontEnd)
+
+### [Components](./Components-FrontEnd)
+
+### [Services](./Services-FrontEnd)
+
+### [Modules](./Modules-FrontEnd)
+
+### [Assets](./Assets)
+
+### [Environment](./Environment-FrontEnd)
