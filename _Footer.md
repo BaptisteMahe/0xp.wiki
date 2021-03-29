@@ -1,4 +1,4 @@
-Liens utiles pour me contacter :
+**Liens utiles pour me contacter :**
 <div>
   <a href="https://www.linkedin.com/in/baptistemahe/">
     <img src="https://img.icons8.com/android/344/linkedin.png" align="center" width="50px" heigh="50px"></img>
