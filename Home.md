@@ -36,30 +36,6 @@ La strcture décrite plus haut est **trés classique** dans le milieu des applic
 Pour bien saisir l'intéret et le fonctionnement des différents composants de l'application je vous conseil d'avoir toujours la page du wiki qui le concerne ouverte à côté au cas où. Au début cela permet de comprendre plus vite et une fois l'application prise en main cela insite à maintenir à jour la documentation pendant des modifications fonctionnelles.
 
 **2ème conseil : Avoir en tête le répertoire**\
-Home
-BackEnd
-  Général
-    Node
-    npm
-    MongoDB 
-    Express
-    server.js
-    setup.js
-  controllers
-    User
-    Company
-    Offer
-    Select
-    Document
-    Avis
-  models
-    user.model
-    company.model
-    offer.model
-    select.model
-    document.model
-    avis.model
-FrontEnd
 
 
 ## 2. Gestion de projet
