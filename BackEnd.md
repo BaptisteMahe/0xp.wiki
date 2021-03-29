@@ -6,3 +6,14 @@ Le BackEnd c'est la partie caché des sites Web. C'est un serveur qui tourne en 
 *Schéma exemple du principe de REST API*
 
 ## Résumé de la section
+
+### [Général](./Général-BackEnd)
+On a les principes fondamentaux de l'application. Sur l'intéret et l'utilisation de **Nodejs**.\
+Avec quelques liens vers des tutos sympas, on ne peut que bien comprendre le BackEnd aprés !\
+On a aussi l'explication des deux dépendences majeures du BackEnd à savoir **MongoDB** et **Express.js**.\
+Les deux fichiers javascript présents dans l'application **server.js** et **setup.js** y sont aussi expliqués.
+
+### [Models](./Models-BackEnd)
+
+### [Controllers](./Controllers-BackEnd)
+
