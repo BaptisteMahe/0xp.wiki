@@ -64,7 +64,17 @@ Nous avons défini 3 types d'utlisateurs dans l'application :
 * student : Il peut consulter les offres, modifier les informations de son profil, ajouter des avis sur les entreprises.
 * company : Il peut consulter les offres, modifier les informations de son profil (différentes du profil étudiant) et ajouter et modifier ses offres.
 
-L'arborescence des pages de contenus du site :
+L'arborescence des pages de contenus du site (FrontEnd) :
 ![arbo](https://github.com/BaptisteMahe/0xp/blob/dev/.github/docs/arbo.jpg)
+
+Les différentes couleurs représentent les accès possibles en fonction du type d'utilisateur avec la légende à gauche.\
+Les pages de contenues en rouge sont des pages pas encore fonctionnelles.
+
+Les différentes strucures de données sont décritent aux pages suivantes :
+*
+*
+*
+*
+
 
 Pour executer l'application en local, se référer au fichier **README.md** du repo.
