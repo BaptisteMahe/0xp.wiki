@@ -1,0 +1,1 @@
+# Les connaissances globale nécessaires pour travailler avec le BackEnd 0xp
