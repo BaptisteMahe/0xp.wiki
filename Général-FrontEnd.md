@@ -1,0 +1,1 @@
+# Les connaissances globales nécessaires pour travailler avec le FrontEnd 0xp
