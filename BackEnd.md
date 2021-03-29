@@ -2,4 +2,4 @@
 
 Le BackEnd c'est la partie caché des sites Web. C'est un serveur qui tourne en continue à l'écoute des différentes demandent des utilisateurs sur le site. Ici il est réaliser à l'aide de **NodeJs** ainsi que la librairie **Express.js** conçu pour simplifier la création de REST API avec NodeJs.
 
-![rest-api]()
+![rest-api](https://github.com/BaptisteMahe/0xp/blob/dev/.github/docs/rest-api.png)
