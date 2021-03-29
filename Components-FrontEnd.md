@@ -1,0 +1,1 @@
+# Description des composants définis dans le FrontEnd
