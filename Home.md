@@ -36,9 +36,14 @@ La strcture décrite plus haut est **trés classique** dans le milieu des applic
 Pour bien saisir l'intéret et le fonctionnement des différents composants de l'application je vous conseil d'avoir toujours la page du wiki qui le concerne ouverte à côté au cas où. Au début cela permet de comprendre plus vite et une fois l'application prise en main cela insite à maintenir à jour la documentation pendant des modifications fonctionnelles.
 
 **2ème conseil : Avoir en tête le répertoire**\
-
+Il est juste sur la droite de l'écran, il permet de naviguer efficacement à travers toute la documentation.
 
 ## 2. Gestion de projet
+
+Prendre rapidement contact avec le Service Entreprise de l'ECM est trés important. Elles sont trés intéressées par le projet et vous aiderons à bien définir les limites et les objectifs.\
+Nous avions personnellement mit un place un cycle de sprints de 2 semaines avec une réunion à chaque fin de sprint avec elle. Nous avons pu bien avancé grâce à cela. Je recommande cette méthode.
+
+
 ## 3. Quelques idées de premières tâches
 
 # 4. Les bases
