@@ -17,7 +17,7 @@ Bon projet et bonne 3A !
 
 Globalement on peut séparer le projet en 3 parties :
 
-![struct](https://github.com/BaptisteMahe/0xp/blob/dev/.github/docs/struct.png)
+![struct](https://github.com/BaptisteMahe/0xp/blob/dev/.github/docs/struct.PNG)
 
 Le **FrontEnd** est le code de l'interface client, le site web en somme, il est écrit en Angular. Il permet aux différents utilisateurs de communiquer au **Backend**, un serveur Node.js pour modifier son profil, ajouter ou chercher des offres ou des entreprises (et bien d'autres fonctionnalités). Toutes ces données sont stockées dans la base donnée MongoDB qui communique avec l'API MongoDB.js de Node.
 
@@ -65,6 +65,6 @@ Nous avons défini 3 types d'utlisateurs dans l'application :
 * company : Il peut consulter les offres, modifier les informations de son profil (différentes du profil étudiant) et ajouter et modifier ses offres.
 
 L'arborescence des pages de contenus du site :
-![arbo](https://github.com/BaptisteMahe/0xp/blob/dev/.github/docs/arbo.png)
+![arbo](https://github.com/BaptisteMahe/0xp/blob/dev/.github/docs/arbo.PNG)
 
 Pour executer l'application en local, se référer au fichier **README.md** du repo.
