@@ -1,1 +1,1 @@
-# Un petit sur Jira
+# Un petit mot sur Jira
