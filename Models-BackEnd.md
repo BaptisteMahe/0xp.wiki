@@ -1,13 +1,13 @@
 # Les modèles de données définis dans le BackEnd
 
-# user.model
+# [user.model](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/models/user.model.js)
 
-# company.model
+# [company.model](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/models/company.model.js)
+ 
+# [offer.model](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/models/offer.model.js)
 
-# offer.model
+# [select.model](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/models/select.model.js)
 
-# select.model
+# [document.model](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/models/document.model.js)
 
-# document.model
-
-# avis.model
+# [avis.model](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/models/avis.model.js)
