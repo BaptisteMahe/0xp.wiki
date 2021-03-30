@@ -2,7 +2,7 @@
 
 # NodeJs
 
-Node.js est une application qui interprète le javascript un peu comme un navigateur web mais sans l'aspect rendu graphique. C'est cette application que l'on utilise pour faire tourner le BackEnd.\
+Node.js est une application qui interprète le javascript un peu comme un navigateur web mais sans l'aspect rendu graphique. C'est cette application que l'on utilise pour faire tourner le BackEnd.
 
 
 [Lien installation](https://nodejs.org/en)\
