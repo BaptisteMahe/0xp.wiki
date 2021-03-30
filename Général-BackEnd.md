@@ -46,9 +46,9 @@ Je ne vais pas détailler son utilisation ici. Vous avez la doc en cliquant sur 
 [Lien tuto MongoDB](https://www.youtube.com/watch?v=9OPP_1eAENg&list=PL4cUxeGkcC9jpvoYriLI0bY8DOgWZfi6u&ab_channel=TheNetNinja)\
 [Lien tuto MongoDB.js](https://www.youtube.com/watch?v=M9Fs-CCe0Jo&ab_channel=HusseinNasser)
 
-# Express
+# [Express](https://expressjs.com/fr/)
 
-[Express](https://expressjs.com/fr/) est une librairie javascript qui simplifie énormément la création de REST API avec NodeJs.\
+Express est une librairie javascript qui simplifie énormément la création de REST API avec NodeJs.\
 On l'utilise dans tout le BackEnd (sauf pour le setup) avec la variable [app](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/server.js#L5) dans le server.js et la variable [router](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/controllers/OfferController.js#L2) dans les contrôleurs.
 
 [Lien tuto](https://www.youtube.com/watch?v=JlgKybraoy4&ab_channel=ProgramWithErik)
