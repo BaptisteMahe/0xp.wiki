@@ -18,7 +18,7 @@ Quelques points importants sur npm :
 * `npm install <package_name>` : permet d'installer une dépendence spécifique de NodeJs. (Rajouter `--save` pour sauvegarder cette dépendance dans le *package.json*)
 * `npm run <script_name>` : permet d'exécuter des scripts persos définis dans le [package.json](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/package.json#L6). Dans le backend nous avons définis les scripts suivants :
   * `dev` : run le serveur avec [Nodemon](https://www.digitalocean.com/community/tutorials/workflow-nodemon-fr) sur le port **3000**. Idéal pour le développement. *cf [server.js](./Général-BackEnd#serverjs)*
-  * `setup` : run le setup pour mettre à jours les [jsonSchema] *cf [setup.js](./Général-BackEnd#setupjs)*(https://docs.mongodb.com/manual/reference/operator/query/jsonSchema/) de la base de données.
+  * `setup` : run le setup pour mettre à jours les [jsonSchema](https://docs.mongodb.com/manual/reference/operator/query/jsonSchema/) *cf [setup.js](./Général-BackEnd#setupjs)* de la base de données.
   * `prod` : run le serveur sur le port 10411 (le port qui m'était attribué sur l'ovh de centrale). Si vous voulez installer le serveur sur un autre système, ce script est à modifier.
   * `deploy` : *cf [CI - CD](./CI-CD-&-Unit-Testing)*
 
