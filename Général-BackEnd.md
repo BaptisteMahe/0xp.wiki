@@ -1,6 +1,6 @@
 # Les connaissances générales nécessaires pour travailler avec le BackEnd 0xp
 
-# NodeJs
+# [NodeJs](https://nodejs.org/en/docs/)
 
 Node.js est une application qui interprète le javascript un peu comme un navigateur web mais sans l'aspect rendu graphique. C'est cette application que l'on utilise pour faire tourner le BackEnd.\
 Cette application est trés semblable à Python que vous devez connaitre sauf qu'elle n'interprète pas du *Python (.py)* mais bien du *Javascript (.js)*.
@@ -8,7 +8,7 @@ Cette application est trés semblable à Python que vous devez connaitre sauf qu
 [Lien installation](https://nodejs.org/en)\
 [Lien tuto](https://www.youtube.com/watch?v=zb3Qk8SG5Ms&list=PL4cUxeGkcC9jsz4LDYc6kv3ymONOKxwBU&ab_channel=TheNetNinja)
 
-# Npm
+# [Npm](https://docs.npmjs.com/)
 
 Le **Node Package Manager** est ce que *pip* est à *Python* mais pour NodeJs. Il sert principalement à gérer les différentes dépendances (packages) d'un projet NodeJs.\
 Il faut savoir pour ce qui est des librairies annexes Node fait différemment de Python et installe toujours les librairies en local dans le projet. On peut les voir dans le dossier **back-node/node_modules** du projets une fois la commande `npm install` exécutée.
@@ -57,4 +57,4 @@ On l'utilise dans tout le BackEnd (sauf pour le setup) avec la variable [app](ht
 
 
 
-# setup.js
+# [setup.js](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/setup.js)
