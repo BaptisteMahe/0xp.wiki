@@ -48,7 +48,7 @@ Je ne vais pas détailler son utilisation ici. Vous avez la doc en cliquant sur 
 
 # Express
 
-[Express](https://expressjs.com/fr/) est une librairie javascript qui simplifie énormément la création de REST API avec NodeJs./
+[Express](https://expressjs.com/fr/) est une librairie javascript qui simplifie énormément la création de REST API avec NodeJs.\
 On l'utilise dans tout le BackEnd (sauf pour le setup) avec la variable [app](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/server.js#L5) dans le server.js et la variable [router](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/controllers/OfferController.js#L2) dans les contrôleurs.
 
 [Lien tuto](https://www.youtube.com/watch?v=JlgKybraoy4&ab_channel=ProgramWithErik)
