@@ -20,7 +20,7 @@ Quelques points importants sur npm :
   * `dev` : run le serveur avec [Nodemon](https://www.digitalocean.com/community/tutorials/workflow-nodemon-fr) sur le port **3000**. Idéal pour le développement.
   * `setup` : run le setup pour mettre à jours les [jsonSchema](https://docs.mongodb.com/manual/reference/operator/query/jsonSchema/) de la base de données.
   * `prod` : run le serveur sur le port 10411 (le port qui m'était attribué sur l'ovh de centrale). Si vous voulez installer le serveur sur un autre système, ce script est à modifier.
-  * `deploy` : cf [CI - CD](./CI-CD-&-Unit-Testing)
+  * `deploy` : *cf [CI - CD](./CI-CD-&-Unit-Testing)*
 
 [Lien installation](https://www.npmjs.com/get-npm) (Normalement il s'installe automatiquement avec NodeJs)\
 [Lien tuto](https://www.youtube.com/watch?v=bdHE2wHT-gQ&list=PL4cUxeGkcC9jsz4LDYc6kv3ymONOKxwBU&index=5&ab_channel=TheNetNinja)
