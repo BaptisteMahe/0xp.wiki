@@ -55,6 +55,8 @@ On l'utilise dans tout le BackEnd (sauf pour le setup) avec la variable [app](ht
 
 # [server.js](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/server.js)
 
-
+C'est le script du server Node. Il contient les logiques générales du BakcEnd :
+* [Import](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/server.js#L7L12) et [application](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/server.js#L27L32) des logiques spécifiques aux différents types de données associées à leurs routes. (Ces logiques sont définis dans les contrôleurs)
+* 
 
 # [setup.js](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/setup.js)
