@@ -2,8 +2,8 @@
 
 # NodeJs
 
-Node.js est une application qui interprète le javascript un peu comme un navigateur web mais sans l'aspect rendu graphique. C'est cette application que l'on utilise pour faire tourner le BackEnd.
-
+Node.js est une application qui interprète le javascript un peu comme un navigateur web mais sans l'aspect rendu graphique. C'est cette application que l'on utilise pour faire tourner le BackEnd.\
+Cette application est trés semblable à Python que vous devez connaitre sauf qu'elle n'interprète pas du *Python (.py)* mais bien du *Javascript (.js)*.
 
 [Lien installation](https://nodejs.org/en)\
 [Lien tuto](https://www.youtube.com/watch?v=zb3Qk8SG5Ms&list=PL4cUxeGkcC9jsz4LDYc6kv3ymONOKxwBU&ab_channel=TheNetNinja)
@@ -27,13 +27,27 @@ Quelques points importants sur npm :
 
 # MongoDB
 
-[Lien installation]()\
-[Lien tuto]()
+Ici on va paler de 2 choses différentes mais trés liées : **MongoDB** la base données en ligne qui stocke nos données et **MongoDB.js** qui est l'API qu'on utilise dans le BackEnd pour communiquer avec la base de données.
+
+1. [MongoDB](https://www.mongodb.com/fr)
+
+MongoDB est une base de données en ligne orientée documents. Cela signifie qu'il y a trés peu de structure imposées aux informations que l'on stocke. Chaque donnée est représentée par un enssemble de paires clef/valeur comme dans du json.\
+Chaque type de document est stocké dans une *collection* sur lesquelles nous avons installé des systèmes de vérification avec le fichiers [setup.js](./Général-BackEnd#setupjs) et les différents [modèles](./Models-BackEnd).
+
+Nous utilisons aussi le système [GridFS](https://www.freecodecamp.org/news/gridfs-making-file-uploading-to-mongodb) de MongoDB pour stocker des fichiers de tailles moyennes (pour les PDF des offres).
+
+Le cluster 0xp se trouve à cette [adresse](https://cloud.mongodb.com/v2/5ddfe09e79358eb7608584f5#clusters/detail/0xp). Il faut un compte + demandez moi de vous ajouter pour y accéder. 
+
+2. [MongoDB.js](http://mongodb.github.io/node-mongodb-native/3.6/api/)
+
+C'est l'API que l'on utilise pour communiquer avec la base de données depuis le BackEnd. C'est une dépendance NodeJS installée à l'aide de npm.
+
+[Lien tuto MongoDB](https://www.youtube.com/watch?v=9OPP_1eAENg&list=PL4cUxeGkcC9jpvoYriLI0bY8DOgWZfi6u&ab_channel=TheNetNinja)\
+[Lien tuto MongoDB.js](https://www.youtube.com/watch?v=M9Fs-CCe0Jo&ab_channel=HusseinNasser)
 
 # Express
 
-[Lien installation]()\
-[Lien tuto]()
+[Lien tuto](https://www.youtube.com/watch?v=JlgKybraoy4&ab_channel=ProgramWithErik)
 
 # server.js
 
