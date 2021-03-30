@@ -57,6 +57,9 @@ On l'utilise dans tout le BackEnd (sauf pour le setup) avec la variable [app](ht
 
 C'est le script du server Node. Il contient les logiques générales du BakcEnd :
 * [Import](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/server.js#L7L12) et [application](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/server.js#L27L32) des logiques spécifiques aux différents types de données associées à leurs routes. (Ces logiques sont définis dans les contrôleurs)
-* 
+* Gestion des erreurs [404](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/server.js#L34L40) (route not found) et [500](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/server.js#L42L48) (internal server error)
+* Permission des accès en *[cross origin](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/server.js#L17L23)* (pour accpeter les requêtes du FrontEnd).
+* [Connexion](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/server.js#L51L59) à la base de données.
+* [Lancement](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/server.js#L60L61) du serveur HTTP.
 
 # [setup.js](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/setup.js)
