@@ -63,3 +63,12 @@ C'est le script du serveur NodeJs. Il contient les logiques générales du BakcE
 * [Lancement](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/server.js#L60L61) du serveur HTTP.
 
 # [setup.js](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/setup.js)
+
+Ce script nous permet de mettre à jour les différents jsonSchemas appliqués aux collections de la base MongoDB.\
+Ces jsonSchemas sont définis dans le dossier [back-node/models](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/models) du projet et importés [ici](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/setup.js#L1L6).\
+Pour plus d'informations sur les jsonSchema c'est [ici](https://docs.mongodb.com/manual/reference/operator/query/jsonSchema/).
+
+Ce script n'a vocation à être éxecuté que lorsque l'on souhaite modifier les modèles de la base donnée : pour **ajouter/modifier/supprimer** un champ à un modèle. Il s'exécute avec la commande npm `npm run setup`.
+* On se connecte à la MongoDB avec la fonction [connect()](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/setup.js#L12L19).
+* [applySingleSchema()](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/setup.js#L21L32) utilise la fonction [db.command()](http://mongodb.github.io/node-mongodb-native/3.6/api/Admin.html#command) qui permet d'envoyer une commande à la base de données. Ici la commande ajoute le schema en argument à la collection dont le nom match le 3ème argument.
+* [applyAllSchemas()](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/setup.js#L33L45) applique tous les jsonSchema importés aux collections correspondantes.
