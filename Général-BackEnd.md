@@ -40,7 +40,8 @@ Le cluster 0xp se trouve à cette [adresse](https://cloud.mongodb.com/v2/5ddfe09
 
 2. [MongoDB.js](http://mongodb.github.io/node-mongodb-native/3.6/api/)
 
-C'est l'API que l'on utilise pour communiquer avec la base de données depuis le BackEnd. C'est une dépendance NodeJS installée à l'aide de npm.
+C'est l'API que l'on utilise pour communiquer avec la base de données depuis le BackEnd. C'est une dépendance NodeJS installée à l'aide de npm.\
+Je ne vais pas détailler son utilisation ici. Vous avez la doc en cliquant sur le titre + les détails de l'utilisations dans les fichiers [server.js](./Général-BackEnd#serverjs), [setup.js](./Général-BackEnd#setupjs) et les [contrôleurs](./Controllers-BackEnd).
 
 [Lien tuto MongoDB](https://www.youtube.com/watch?v=9OPP_1eAENg&list=PL4cUxeGkcC9jpvoYriLI0bY8DOgWZfi6u&ab_channel=TheNetNinja)\
 [Lien tuto MongoDB.js](https://www.youtube.com/watch?v=M9Fs-CCe0Jo&ab_channel=HusseinNasser)
