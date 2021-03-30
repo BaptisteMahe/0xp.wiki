@@ -38,7 +38,10 @@ Pour bien saisir l'intéret et le fonctionnement des différents composants de l
 **2ème conseil : Avoir en tête le répertoire.**\
 Il est juste sur la droite de l'écran, il permet de naviguer efficacement à travers toute la documentation.
 
-**3ème conseil : Le maintenir à jour**\
+**3ème conseil : Utiliser les liens.**\
+Ce wiki est truffé de liens vers le repo, vers de la doc et vers des tutos. Utilisez les pour bien comprendre pars vous-même.
+
+**4ème conseil : Le maintenir à jour**\
 Pour les prochains ou les personnes qui vont maintenir l'application, il est toujours intéressant d'avoir une doc à jour. Mettez ce wiki à jour avec vos modifications pour conserver son utilité !
 
 ## 2. Gestion de projet
