@@ -70,7 +70,7 @@ L'arborescence des pages de contenus du site (FrontEnd) :
 Les différentes couleurs représentent les accès possibles en fonction du type d'utilisateur avec la légende à gauche.\
 Les pages de contenues en rouge sont des pages pas encore fonctionnelles.
 
-Pour le fonctionnement du stockage et vérifications des données à l'aide de MongoDB c'est [ici](./models).\
+Pour le fonctionnement du stockage et vérifications des données à l'aide de MongoDB c'est [ici](./Models-FrontEnd).\
 Les différentes strucures de données sont décritent aux pages suivantes :
 * [user.model](./user.model)
 * [company.model](./company.model)
