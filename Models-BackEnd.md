@@ -39,3 +39,8 @@ Note: Ces modèles correspondent au modèle [SelectOption](https://github.com/Ba
 
 Modèle de base. Regarder les descriptions...\
 Note: utilisation des propriétés *minimum* et *maximum* de JsonSchema.
+
+# [GridFs](https://docs.mongodb.com/manual/core/gridfs/) et la gestion des fichiers
+
+Nous utilisons le système *GridFs* de MongoDB pour le stockage des PDF des offres. Les fichiers sont stockés dans les collections [fs.chuncks](https://cloud.mongodb.com/v2/5ddfe09e79358eb7608584f5#metrics/replicaSet/5f6a270ae99f513b596e3976/explorer/0xpDB/fs.chunks/find) et [fs.files](https://cloud.mongodb.com/v2/5ddfe09e79358eb7608584f5#metrics/replicaSet/5f6a270ae99f513b596e3976/explorer/0xpDB/fs.files/find).\
+Cf [DocumentController.js](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/controllers/DocumentController.js) pour la gestion de ces fichiers.
