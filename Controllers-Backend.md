@@ -4,7 +4,7 @@ Alors, un contrôleur qu'est-ce que c'est ?\
 Et bien c'est un objet, ici un **express.Router()**, dans lequel on va encapsuler la logique de *contrôle* de notre modèle (cf [définition des modèles](https://github.com/BaptisteMahe/0xp/wiki/Models-BackEnd)) et la route d'accès à cette logique dans notre REST API. Petit tuto sur les [Restful Controller](https://lo-victoria.com/build-a-rest-api-with-nodejs-routes-and-controllers).\
 Globalement nos contrôleurs vont définir un certain nombre de méthodes (GET, POST, PUT, DELETE...) que le Front va pouvoir accéder grâce à des requêtes HTTP.
 
-Une fois de plus je ne vais pas détailler chaque ligne de code mais simplement faire un résumé un peu global des fonctionnalités des contrôleurs. Pour bien comprendre, y'a pas de secret, il faut se plonger dans le code.
+Une fois de plus je ne vais pas détailler chaque ligne de code mais simplement faire un résumé un peu global des fonctionnalités des contrôleurs. Pour bien comprendre, y'a pas de secret, il faut se plonger dans le code (cliquez sur les titres).
 
 # [User](https://github.com/BaptisteMahe/0xp/blob/dev/back-node/controllers/UserController.js)
 
