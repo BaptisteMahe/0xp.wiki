@@ -14,6 +14,7 @@
     * [offer.model](./Models-BackEnd#offermodel)
     * [les modèles domain.model et sector.model](./Models-BackEnd#les-modèles-domainmodel-et-sectormodel)
     * [avis.model](./Models-BackEnd#avismodel)
+    * [GridFs et la gestion des fichiers](https://github.com/BaptisteMahe/0xp/wiki/Models-BackEnd#gridfs-et-la-gestion-des-fichiers)
   * [Controllers](./Controllers-BackEnd)
     * [User](./Controllers-BackEnd#user)
     * [Company](./Controllers-BackEnd#Company)
